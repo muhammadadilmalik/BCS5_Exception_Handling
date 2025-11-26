@@ -1,0 +1,3 @@
+javac -cp ".;lib/mysql-connector-j-8.4.0.jar" -d out src/TestDBApp.java
+jar --create --file TestDBApp.jar --main-class=TestDBApp -C out .
+java -cp "TestDBApp.jar;lib/mysql-connector-j-8.4.0.jar" TestDBApp
